@@ -1,0 +1,338 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.logo a {
+    font-size: 2em;
+    font-weight: 700;
+    color: #253f3b;
+    text-decoration: none;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.main-nav li {
+    margin-right: 20px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #000;
+}
+
+
+.search-bar input {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 250px;
+}
+
+.user-actions a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #555;
+}
+
+.user-actions a:hover {
+    color: #000;
+}
+
+/* Main Content */
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-banner {
+    background-image: url(../ajio2img.jpg);
+    background-size: cover;
+    background-position: center;
+    color: rgb(13, 10, 10);
+    text-align: center;
+    padding: 80px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.banner-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.banner-content p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.shop-now-btn {
+    display: inline-block;
+    background-color: #007bff;
+    color: rgb(15, 4, 4);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.shop-now-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Product Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-item {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+}
+
+.product-item img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    height: 300px;
+}
+
+.product-item h3 {
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.product-item p {
+    font-weight: 700;
+    color: #e60023;
+}
+
+/* Footer */
+footer {
+    background-color: #145a8f;
+    border-top: 1px solid #ddd;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.footer-links {
+    margin: 15px;
+}
+
+.footer-links h4 {
+    color: #cacdd1;
+    margin-bottom: 10px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li a {
+    text-decoration: none;
+    color: #cac6c6;
+    line-height: 1.8;
+}
+
+.footer-links li a:hover {
+    text-decoration: underline;
+}
+
+/* New Section: Fashion's Headliners */
+.fashion-headliners-section {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.fashion-headliners-section h2 {
+    font-size: 1.5em;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.banner-carousel {
+    display: flex;
+    overflow-x: auto; /* Enables horizontal scrolling */
+    gap: 15px; /* Spacing between banners */
+    padding-bottom: 20px;
+    scroll-snap-type: x mandatory; /* Creates a snapping effect */
+}
+
+/* Hide the scrollbar for a cleaner look */
+.banner-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.banner-item {
+    flex: 0 0 auto; 
+    scroll-snap-align: start;  
+    width: 70%; 
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.banner-item img {
+    display: block;
+    width: 100%;
+    height: 500px;
+}
+
+/* Adjust banner size for larger screens */
+@media (min-width: 768px) {
+    .banner-item {
+        width: 40%;
+    }
+}
+
+/* Adjust banner size for very large screens */
+@media (min-width: 1024px) {
+    .banner-item {
+        width: 30%;
+    }
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+
+@media (max-width: 768px) {
+    .top-nav {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+     .main-nav {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+     .search-bar {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+     .user-actions {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    .hero-content h2 {
+        font-size: 2.5rem;
+    }
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    .profile-photo {
+        width: 200px;
+        height: 200px;
+    }
+    .skills-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 20px;
+    }
+    .education-grid, .project-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-button, .cta-button {
+        width: 80%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 95%;
+    }
+    .logo {
+        font-size: 1.5rem;
+    }
+    .nav-links {
+        flex-direction: column;
+    }
+    .hero-section {
+        padding: 80px 10px;
+    }
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    .hero-content p {
+        font-size: 1rem;
+    }
+    .about-content p {
+        text-align: justify;
+    }
+    .skill-card {
+        padding: 15px;
+    }
+    .skill-card img {
+        width: 50px;
+        height: 50px;
+    }
+}
